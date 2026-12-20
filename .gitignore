@@ -1,0 +1,12 @@
+# Local secrets — never commit this file
+.env
+.env.*
+!.env.example
+
+# Tooling
+.vercel/
+node_modules/
+
+# OS noise
+.DS_Store
+Thumbs.db
